@@ -8,7 +8,7 @@
 - [Razor pages](https://learn.microsoft.com/en-us/aspnet/core/razor-pages/?view=aspnetcore-8.0) is a page-based programming model that makes building web UI easier and more productive.
 - NET 8.0 is the latest long-term supported release
 
-Used tools:
+Used tools
 - git krakken
 - postman
 - swagger api documentation for our api so we can test it better
@@ -27,6 +27,10 @@ Used tools:
 - Chatgpt was used to translate small parts of code/methods. not everything if fully correct. And we still heavily used the [Microsoft Documentation](https://learn.microsoft.com/en-us/aspnet/core/mvc/views/layout?view=aspnetcore-8.0) along with Chatgpt.
 - TODO: talk about who worked on what.
 
-## Future considerations:
+## Dockerisation
+
+_to be added ..._
+
+## Future considerations
 - we need to consider how our url actions work. There are multiple ways of doing it in ASP.NET Core and we are mixing it
 - we know that the current way of authentication is not entirely secure, but we will look at security later.
