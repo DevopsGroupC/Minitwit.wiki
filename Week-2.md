@@ -18,8 +18,9 @@
 - Dependency injection is implemented so we can easily change the database service.
 
 ### Dockerisation
-
-_to be added ..._
+- We have provided a Dockerfile in the repository root, which enables us to automate the process of building the project's image and running it in an independent container.
+- This Dockerfile relies on two official .NET images: the Software Development Kit (SDK) image, which provides all the tools for building, compiling, testing, and debugging .NET applications; and the .NET ASP Runtime Environment, which provides the environment to run our .NET ASP application.
+- This Dockerfile also contains all database specific files. This approach will most likely be changed at a future point in time, where the database will be configured to run on an independent container.
 
 ## Updates
 - We added a .NET project template to streamline the setup or development process.
