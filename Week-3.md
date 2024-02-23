@@ -35,6 +35,7 @@ Method: `GET`
 Functionality: Returns the latest processed simulator action ID.
 Changes: Store the latest processed command ID in a file. Implement an endpoint to read and return this value.
 
-we made a separate controller named `APIController.cs` with rhe [[ApiController]](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.apicontrollerattribute) attribute and [[Route]](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.routeattribute) attribute
+we made a separate controller named `APIController.cs` with rhe [[ApiController]](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.apicontrollerattribute) attribute and [[Route]](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.mvc.routeattribute) attribute. Route attribute is set to api, which will become a new directory for all the actionTasks inside our API controller
+
 
 
