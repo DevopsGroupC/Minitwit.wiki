@@ -14,3 +14,10 @@ From [Session 3](https://github.com/itu-devops/lecture_notes/blob/master/session
 DockerHub- alternative way to store docker images.
 -for the free plan, repositories should be public.
 - make an account on dockerhub, and set your username and password. 
+
+Interesting error from the exercises:
+![image](https://github.com/ebrvc/DevOps-GroupC/assets/89137171/ccd6ee33-9e46-40cf-8ab3-33d636959727)
+
+the command inside vagrant file is not recognise, therefore the docker plugins do not end up being installed in the VM. **Solution:** entered via openSSH and manually installed docker-compose-v2 and docker.service
+
+it solved the github action issue
