@@ -32,7 +32,7 @@ Remember to add the following to the ~/.bashrc or ~/.zshrc file:
 
 source /usr/local/share/chruby/chruby.sh
 For macOS
-`source $HOMEBREW_PREFIX/opt/chruby/share/chruby/chruby.sh # Or run `brew info chruby` to find out installed directory`
+`source $HOMEBREW_PREFIX/opt/chruby/share/chruby/chruby.sh`  Or run `brew info chruby` to find out installed directory
 
 ###
 Ruby script is created. We have a local .env file, We have installed the "dotenv" package for ruby via `gem install dotenv` 
