@@ -15,9 +15,25 @@ DockerHub- alternative way to store docker images.
 -for the free plan, repositories should be public.
 - make an account on dockerhub, and set your username and password. 
 
+#Exercises
 Interesting error from the exercises:
 ![image](https://github.com/ebrvc/DevOps-GroupC/assets/89137171/ccd6ee33-9e46-40cf-8ab3-33d636959727)
 
 the command inside vagrant file is not recognise, therefore the docker plugins do not end up being installed in the VM. **Solution:** entered via openSSH and manually installed docker-compose-v2 and docker.service
 
 it solved the github action issue
+
+#25th feb - provisioning a droplet through web-api
+We will be following https://docs.digitalocean.com/reference/api/example-usage/ and https://docs.digitalocean.com/products/droplets/how-to/create/
+
+### installing rubygems
+- For mac users: follow this tutorial: https://stackoverflow.com/questions/51126403/you-dont-have-write-permissions-for-the-library-ruby-gems-2-3-0-directory-ma
+Remember to add the following to the ~/.bashrc or ~/.zshrc file:
+
+source /usr/local/share/chruby/chruby.sh
+For macOS
+`source $HOMEBREW_PREFIX/opt/chruby/share/chruby/chruby.sh # Or run `brew info chruby` to find out installed directory`
+
+###
+Ruby script is created. We have a local .env file, We have installed the "dotenv" package for ruby via `gem install dotenv` 
+
