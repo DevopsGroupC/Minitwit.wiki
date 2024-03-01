@@ -35,6 +35,10 @@ For macOS
 `source $HOMEBREW_PREFIX/opt/chruby/share/chruby/chruby.sh`  Or run `brew info chruby` to find out installed directory
 
 Ruby script is created. We have a local .env file, We have installed the "dotenv" package for ruby via `gem install dotenv` 
+We faced difficulties adding the docker access token through the droplet kit. After having tried different approaches and consulting stack overflow, we dived into the Vagrantfile known from exercises. 
+
+Heavily inspired from the provided vagrant file from exercises and the documentation, we created a Vagrantfile to create and configure our droplet on Digital Ocean. 
+Initially we had put the docker password into our environment and provided that for the droplet. We have since changed this to use an access token. 
 
 ### 29th Feb - Deploy.sh
 Deploy.sh used the wrong path for cd: 'cd csharp-minitwit' it should be 'cd /csharp-minitwit'. For some reason the script is run, but from the root, and for some other reason, the cd command in the shell script requires a '/' in front, although this is not necessary when SSH'ing into the server manually.
