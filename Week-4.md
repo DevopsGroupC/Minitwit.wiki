@@ -23,10 +23,10 @@ the command inside vagrant file is not recognise, therefore the docker plugins d
 
 it solved the github action issue
 
-#25th Feb - provisioning a droplet through web-api
+### 25th Feb - provisioning a droplet through web-api
 We will be following https://docs.digitalocean.com/reference/api/example-usage/ and https://docs.digitalocean.com/products/droplets/how-to/create/
 
-### installing rubygems
+#### installing rubygems
 - For mac users: follow this tutorial: https://stackoverflow.com/questions/51126403/you-dont-have-write-permissions-for-the-library-ruby-gems-2-3-0-directory-ma
 Remember to add the following to the ~/.bashrc or ~/.zshrc file:
 
@@ -34,8 +34,7 @@ source /usr/local/share/chruby/chruby.sh
 For macOS
 `source $HOMEBREW_PREFIX/opt/chruby/share/chruby/chruby.sh`  Or run `brew info chruby` to find out installed directory
 
-###
 Ruby script is created. We have a local .env file, We have installed the "dotenv" package for ruby via `gem install dotenv` 
 
-#29th Feb
+### 29th Feb - Deploy.sh
 Deploy.sh used the wrong path for cd: 'cd csharp-minitwit' it should be 'cd /csharp-minitwit'. For some reason the script is run, but from the root, and for some other reason, the cd command in the shell script requires a '/' in front, although this is not necessary when SSH'ing into the server manually.
