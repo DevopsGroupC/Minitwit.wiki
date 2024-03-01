@@ -40,5 +40,22 @@ We faced difficulties adding the docker access token through the droplet kit. Af
 Heavily inspired from the provided vagrant file from exercises and the documentation, we created a Vagrantfile to create and configure our droplet on Digital Ocean. 
 Initially we had put the docker password into our environment and provided that for the droplet. We have since changed this to use an access token. 
 
+#### We have followed the exercises session for the deployment workflow. we have set up the following secrets to our github database:
+- DOCKER_USERNAME: aswr
+- DOCKER_PASSWORD: personal token which reads- and writes
+- SSH_USER: in our case is root
+- SSH_KEY: has to be adjusted so each of our computers have a key registered to the droplet
+- SSH_HOST
+
+we have adjusted the workflow so that on pull request, specifically, when we enable "auto merge" in the pull request, the workflow gets triggered. When the workflow passes, the pull request it merged to main.
+
+we adjusted in the settings:
+-> settings > general > pull-requests > Allow auto-merge checked
+![image](https://github.com/ebrvc/DevOps-GroupC/assets/89137171/2af5e9de-8a23-4f20-b430-307a9173957b)
+-> settings > Branches > require status checks before merging
+![image](https://github.com/ebrvc/DevOps-GroupC/assets/89137171/20647f83-962a-424d-9a05-d79e3b464883)
+
+
+
 ### 29th Feb - Deploy.sh
 Deploy.sh used the wrong path for cd: 'cd csharp-minitwit' it should be 'cd /csharp-minitwit'. For some reason the script is run, but from the root, and for some other reason, the cd command in the shell script requires a '/' in front, although this is not necessary when SSH'ing into the server manually.
