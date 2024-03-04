@@ -27,7 +27,7 @@ We made new keys to use for the pre-production server, and used these instead. W
 ### preproduction-deployment.yml
 First of all we changed it such that the workflow is activated on a push to develop. Then we made sure that we use the ´Dockerfile-pre´ (see changes to this file below). We made sure that we used the preproduction key when deploying to the server. 
 
-### Folder: ´remote_files_preproduction´ with ´deploy.sh´ and ´docker-compose.yml´ in it
+### Folder: remote_files_preproduction with deploy.sh and docker-compose.yml in it
 The `docker-compose.yml` is almost similar to the file used for the production server, however we do not link it with the volume that the production server is using for the database. And it is making use of the repository called ´csharptwit-preproduction´. The ´deploy.sh´ is the same as the production server's file. 
 
 ### Dockerfile-pre
