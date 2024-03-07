@@ -32,3 +32,6 @@ The `docker-compose.yml` is almost similar to the file used for the production s
 
 ### Dockerfile-pre
 Because we have an appsettings.json file for both development and production, we made sure that the Dockerfile-pre was linking to the development appsetting file. 
+
+## Switching to ORM
+- Because we already work with a lot of Microsoft's services, we decided on using ´Entity Framework Core´ which is an ORM made by Microsoft. 
