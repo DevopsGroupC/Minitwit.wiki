@@ -25,3 +25,6 @@ DOMContentLoaded and load are two events that fire when the browser parses and r
   `GROUP BY whom_id`
 `) AS follower_counts;`
 > - response: 1.89
+
+## status for group c
+![image](https://github.com/ebrvc/DevOps-GroupC/assets/89137171/3b77c652-1cc6-4177-80f9-492248149b07)
