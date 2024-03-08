@@ -2,6 +2,9 @@
 
 The following document takes "The DevOps Handbook" by Gene Kim as a guiding material in order to document all the actions taken to support what the author calls the Three Ways. The Three Ways is a set of principles that guide the DevOps mindset and aim at improving the efficiency and efficacy of the development process and they are the output of applying the most trusted principles from the domain of physical manufacturing and leadership to the IT value stream   
 
+>[!IMPORTANT]
+> Even though there might be areas where we have not implemented a specific process yet, they will still be mentioned so future edits to this Handbook can include them.
+
 ## The First Way: The Principles of Flow
 
 ### **Make our work visible**
