@@ -6,7 +6,7 @@ We use "aswr" account, ask Anne Sofie or Ellie for password.
 
 ## Setting up the database
 - Created a volume to our droplet
-- Changed the path for our database file to "app/Databses/datases" and the schema.sql to "app/Databses"
+- Changed the path for our database file to "app/Databases/databases" and the schema.sql to "app/Databases"
 - We decided to keep the sqlite, and moved it to the volume, because this was a simple way for us to detach our database from our application. 
 - installed sqlite: use `sudo apt-get install -y sqlite3 libsqlite3-dev` (this has to be added to vagrant file intialiser)
 - To enter sqlite use: 
