@@ -52,7 +52,7 @@ Are we doing any work that does not add value to the customer?
 
 - #### **Extra features**:
 
-Are we developing any feature outside of the course requirements?
+Are we developing any feature outside of the course requirements? Are we prioritising hard requirements over extra features?
 
 - #### **Task switching**: 
 
@@ -60,11 +60,11 @@ Do we feel that we need to switch tasks too often?
 
 - #### **Waiting**:
 
-Do we identify any blockers? Are we communicating them in an open way so others can help us unblock?
+Do we identify any blockers? Are we communicating them in an open way so others can help us unblock them?
 
 - #### **Motion**: 
 
-Motion waste can be created when people who need to communicate frequently are not colocated. 
+Motion waste can be created when people who need to communicate frequently are not colocated. Handoffs also create motion waste and often require additional communication.
 
 - #### **Defects**: 
 
@@ -72,6 +72,7 @@ Incorrect, missing, or unclear information, materials, or products create waste,
 
 - #### **Nonstandard or manual work**
 
+What other parts of the development process do we want to automatise to reduce manual work?
 
 - #### **Heroics**: 
 
@@ -84,29 +85,26 @@ Are we having these situations currently? If we are, it is always welcomed to re
 
 ### **Working safely within complex systems**
 
+Do our current tests ensure that changes to the code base are safe to deploy to production?
+
+The ```preproduction server```is one element that we are implementing so we have an opportunity of testing changes before deploying to production.  
+
 ### **See problems as they occur**
+
+What mechanisms do we have in place for monitoring and logging our systems in production? Do we have a mechanism to ensure feedback is incorporated into development practices?
+
+We currently use the provided status page for all groups (http://206.81.24.116/status.html) to visualise problems and errors in our application. In the future we will add more tools to visualise them, such as Grafana to add metrics and logging tools. Digital Ocean also provides Monitoring and Resource alert tools that we are not currently using.
 
 ### **Swarm and solve problems to build new knowledge**
 
 ### **Enable optimizing for downstream work centers**
 
-Triggering questions:
-1. **What mechanisms do we have in place for monitoring and logging our systems in production?**
-   - This enables quick feedback on system performance and issues.
-2. **How do we ensure that feedback from operations is incorporated into development practices?**
-   - Look for ways to close the loop between ops and dev.
-3. **What practices do we have for sharing feedback among team members?**
-   - Regular retrospectives, demos, etc.
-4. **How do we facilitate real-time communication and collaboration between team members?**
-   - Consider tools and practices that enhance communication.
-5. **What automated tests do we have in place to provide feedback on code changes?**
-   - Unit tests, integration tests, etc.
 
 ## The Third Way: The Principles of Continual Learning and Experimentation
 
-### **Enabling organizational learning and a safety culture**
+### **Enabling organisational learning and a safety culture**
 
-### **Institucionalize the improvement of daily work**
+### **Institutionalise the improvement of daily work**
 
 ### **Transform local discoveries into global improvements**
 
