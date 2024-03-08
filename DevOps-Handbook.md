@@ -21,6 +21,8 @@ The team has implicitly adopted a mindset that tries to reduce batch sizes. For 
 
 Moreover, the chosen development flow (Git Flow) supports the use of feature branches. By splitting a big task into multiple smaller features we allow multiple developers to work in smaller and more manageable tasks in parallel, reducing the risk that entail developing bigger features. 
 
+The release of new features is done manually every week through Github's Release feature. This could potentially be automatised in the future.
+
 ### **Reduce the number of handoffs**
 
 Ideally, a ticket should be started and finished by the same developer/s that were assigned to it. Reducing or eliminating handoffs contributes to avoiding knowledge loss and unnecessary documentation. 
