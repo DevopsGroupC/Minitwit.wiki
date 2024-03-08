@@ -109,6 +109,8 @@ Digital Ocean's Droplets and Volumes do not auto-resize, but we have created two
 
 ### **Swarm and solve problems to build new knowledge**
 
+The mentioned alerts under "**See problems as they occur**" will trigger an email to some of the developers in the team so they are timely informed to solve the issues. 
+
 ### **Enable optimizing for downstream work centers**
 
 
