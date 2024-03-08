@@ -95,6 +95,7 @@ What mechanisms do we have in place for monitoring and logging our systems in pr
 
 We currently use the provided status page for all groups (http://206.81.24.116/status.html) to visualise problems and errors in our application. In the future we will add more tools to visualise them, such as Grafana to add metrics and logging tools. Digital Ocean also provides Monitoring and Resource alert tools that we are not currently using.
 
+
 ### **Swarm and solve problems to build new knowledge**
 
 ### **Enable optimizing for downstream work centers**
