@@ -1,3 +1,5 @@
+## week 06 prep questions
+
 Can you figure out the following properties of your ITU-MiniTwit with your group fellows?
 
 - CPU load during the last hour/the last day.
