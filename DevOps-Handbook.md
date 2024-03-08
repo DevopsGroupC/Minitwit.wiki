@@ -101,6 +101,12 @@ We currently use the provided status page for all groups (http://206.81.24.116/s
 <img width="500" alt="Screenshot of status for all groups page showing app errors by group" src="https://github.com/ebrvc/DevOps-GroupC/assets/80256770/8c159720-661d-4ae1-8994-aaf5cfcc375c">
 </p>
 
+Digital Ocean's Droplets and Volumes do not auto-resize, but we have created two Resource alerts that will keep the development team well informed in case we need to scale up the available resources.
+
+<p align="center">
+<img width="500" alt="Digital Ocean's resource alerts screenshot" src="https://github.com/ebrvc/DevOps-GroupC/assets/80256770/974a2fdd-a79c-4b7a-8b27-8f17b7ebaf36">
+</p>
+
 ### **Swarm and solve problems to build new knowledge**
 
 ### **Enable optimizing for downstream work centers**
