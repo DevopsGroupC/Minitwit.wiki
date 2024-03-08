@@ -11,7 +11,9 @@ The following document takes "The DevOps Handbook" by Gene Kim as a guiding mate
 
 To organise and make work visible we decided to capitalise Github's built in Project tab, which provides an adaptable spreadsheet for tracking work, and which also integrates with Issues and Pull Requests. This tool provides a comprehensive visibility to the current state of each ticket and an easy-to-understand interface for developers and stakeholders.
 
+<p align="center">
 <img width="1000" alt="DevOps Team Planning spreadsheet screenshot" src="https://github.com/ebrvc/DevOps-GroupC/assets/80256770/ce0afabb-7ef8-4cd3-8cd4-abe116185c9b">
+</p>
 
 A new Issue is created to document a new requirement and is automatically shown in the Project board as a "Todo" item. When a team member is assigned to such issue, it is moved into the "In Progress" state. The development phase takes part, and when the issue is closed, it is automatically moved to the "Done" status in the board. Closing an issue as "not planned" takes the ticket to the "Aborted" status.
 
@@ -95,6 +97,9 @@ What mechanisms do we have in place for monitoring and logging our systems in pr
 
 We currently use the provided status page for all groups (http://206.81.24.116/status.html) to visualise problems and errors in our application. In the future we will add more tools to visualise them, such as Grafana to add metrics and logging tools. Digital Ocean also provides Monitoring and Resource alert tools that we are not currently using.
 
+<p align="center">
+<img width="500" alt="Screenshot of status for all groups page showing app errors by group" src="https://github.com/ebrvc/DevOps-GroupC/assets/80256770/8c159720-661d-4ae1-8994-aaf5cfcc375c">
+</p>
 
 ### **Swarm and solve problems to build new knowledge**
 
