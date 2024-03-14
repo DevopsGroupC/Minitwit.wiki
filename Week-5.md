@@ -33,5 +33,42 @@ The `docker-compose.yml` is almost similar to the file used for the production s
 ### Dockerfile-pre
 Because we have an appsettings.json file for both development and production, we made sure that the Dockerfile-pre was linking to the development appsetting file. 
 
+## Complete deployment flow overview 🚧👷‍♀️Under construction👷🚧
+### GitHub Actions Workflow (production.yml and preproduction.yml): 
+
+This is the entry point of the deployment process. It's triggered on pull requests or manual dispatches against the ```main``` branch for ```production``` and ```develop``` for ```preproduction```. 
+
+> [!IMPORTANT]
+> Triggering a workflow in Github Actions creates a virtual machine in which all next steps are executed. 
+
+The workflow consists of several jobs:
+- Checkout: Checks out the source code.
+- Docker Login: Logs into Docker Hub using secrets stored in the GitHub repository.
+- Docker Build and Push: Builds the Docker image of your application and pushes it to Docker Hub, tagging it as the latest version.
+- SSH Configuration and Deployment: Configures SSH using the provided keys and credentials, and runs the deploy.sh script described next.
+
+### deploy.sh: 
+This shell script is first called by the deployment workflow and runs inside the Github Actions virtual machine. It uses the installed Docker engine (installed by the production.yml workflow when the ```Set up Docker Buildx```step was executed) to pull the latest image of the csharp-minitwit app (pushed by the ```Build and push csharptwitimage```step from the production.yml workflow) from Docker Hub and starts or updates the app container according to the docker-compose.yml file.
+
+### docker-compose.yml: 
+It spins up a container using the latest Docker image of the csharp-minitwit pulled from our Docker Hub repository and sets up the necessary ports and volumes.
+
+### vagrantfile: 
+> [!IMPORTANT]
+> I am missing to understand the provisioning of the vagrantfile to the Digital Ocean droplet. Is this manually made? If so, it looks to me that the deployment workflow dies after running the docker-compose file, but that csharp-minitwit container actually dies in the Github Actions virtual machine, and it is not that container which is used inside the droplet. [To confirm with Cecilia and team]
+
+This is used for provisioning and managing the virtual machine on Digital Ocean. It:
+
+- Sets up a Digital Ocean droplet as per the configuration.
+- Installs Docker and Docker Compose on the droplet.
+- Opens necessary ports (for your app and SSH).
+- Sets environment variables needed by your app and the deploy.sh script.
+
+It seems the Vagrantfile is primarily used for setting up the environment on Digital Ocean, ensuring the droplet is correctly configured to run your application. The deploy.sh script is then responsible for the actual deployment of your application using Docker Compose.
+
+### create_droplet.rb
+> [!IMPORTANT]
+> I am missing to understand when and if this file is called somewhere in the deployment flow.
+
 ## Switching to ORM
 - Because we already work with a lot of Microsoft's services, we decided on using `Entity Framework Core` which is an ORM made by Microsoft. 
