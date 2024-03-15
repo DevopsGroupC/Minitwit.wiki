@@ -1,5 +1,4 @@
 ### Setting up monitoring
 To set up monitoring we changed our docker compose files to include grafana and prometheus. Furthermore we made the file `prometheus.yml`. Because our workflow is not pushing any changes to the `docker-compose.yml` file onto our server, we shh into the server and changed the new things to the `docker-compose.yml` and we made a secure copy of our `prometheus.yml` file by using this command `scp prometheus.yml root@209.38.178.164:/csharp-minitwit/prometheus.yml`. 
-After making sure that the correct files was on our server we ran ´docker compose -f docker-compose.yml pull
-docker compose -f docker-compose.yml up -d´to take down the old docker image and create the new one that included the grafana and prometheus. 
-- After setting up the grafane and prometheus, we changed the password to what Helge asked us to do. 
+After making sure that the correct files was on our server we ran `docker compose -f docker-compose.yml pull
+docker compose -f docker-compose.yml up -d` to take down the old docker image and create the new one that included the grafana and prometheus. After setting up the grafane and prometheus, we changed the password to what Helge asked us to do. 
