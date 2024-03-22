@@ -33,6 +33,8 @@ https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#-git-commit-guid
 * test: Adding missing or correcting existing tests
 * chore: Changes to the build process or auxiliary tools and libraries such as documentation generation
 
+#### Copying files from local to remote server
+To make sure that the files we have placed on the server is dynamically updated, we added to the workflow that the files should be secured copied (`scp`) into the server every time the workflow runs. Therefore, if we change something in the files (in the `remote_files` and `remote_files_preproduction` folders) locally it will be automatically deployed to the server when the workflow runs. 
 
 
 
