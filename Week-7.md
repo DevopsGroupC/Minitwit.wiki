@@ -1,11 +1,29 @@
 ### Setting up monitoring
-To set up monitoring we changed our docker compose files to include grafana and prometheus. Furthermore we made the file `prometheus.yml`. Because our workflow is not pushing any changes to the `docker-compose.yml` file onto our server, we shh into the server and changed the `docker-compose.yml` file to the new one, and we made a secure copy of our `prometheus.yml` file onto the server by using this command `scp prometheus.yml root@209.38.178.164:/csharp-minitwit/prometheus.yml`. 
+To set up monitoring we changed our docker compose files to include ```Prometheus``` and ```Grafana```. Configuring Prometheus involved some changes and configurations to our codebase:
+
+- Adding the corresponding package to our project: ```prometheus-net.AspNetCore```(Prometheus client that allows us to configure a ```/metrics``` endpoint and write parameterized application metrics)
+- Adding the corresponding metric implementation: These can be seen in the ```ApplicationMetrics.cs``` file. 
+- Selecting when to trigger such measurements: the use of them can be inspected in ```CatchAllMiddleware.cs```.
+
+Prometheus and Grafana servers are provisioned through the previously docker-compose.yml file. Besides, Prometheus requires some further configuration in order to know which endpoint to scrape for metrics; this config resides in ```prometheus.yml```.
+
+> **_NOTE:_** Because our workflow is not pushing any changes to the `docker-compose.yml` file onto our server, we shh into the server and changed the `docker-compose.yml` file to the new one, and we made a secure copy of our `prometheus.yml` file onto the server by using this command `scp prometheus.yml root@209.38.178.164:/csharp-minitwit/prometheus.yml`. 
 After making sure that the correct files was on our server we ran `docker compose -f docker-compose.yml pull
 docker compose -f docker-compose.yml up -d` to take down the old docker image and create the new one that included the grafana and prometheus. After setting up the grafane and prometheus, we changed the password to what Helge asked us to do. 
 
+#### Scrapped metrics:
+- ```minitwit_http_request_duration_seconds```: through the measurement of the request duration and the provisioning of endpoint labels, we intend to create a Histogram that presents the average response time by endpoint. This could be used to further improve on poorly behaving endpoints in the future.
+
+PromQL query used: ```avg by(endpoint) (minitwit_http_request_duration_seconds_sum{endpoint!="other"} / minitwit_http_request_duration_seconds_count{endpoint!="other"})```
+
+- ```minitwit_http_requests_total```: through the measurement of the total requests received by the application and the provisioning of endpoint labels, we can have visibility of which endpoints are the most important for our application, and also work as a way of detecting other metrics such as total registered users or total messages written.
+
+- ```minitwit_http_response_status_code_total```: through the measurement of the total of status codes returned by the application responses we could introduce some monitoring targeting the most critical status codes, such as 401(Unauthorized), 404 (Not found), 429(Too Many Requests), 500 (Internal Server Error), 503(Service Unavailable), etc. 
+
+> **_NOTE:_** Talk about further metrics that could be useful and explain time constraints if we do not manage to implement them.
 
 ### Releases
-we are using semantic-release plugin together with the "release" workflow file. semantic-release is originally meant for publishing and working with node/npm packages, but we are using it purely for the functionality of automating and publishing github releases.
+We are using semantic-release plugin together with the "release" workflow file. semantic-release is originally meant for publishing and working with node/npm packages, but we are using it purely for the functionality of automating and publishing github releases.
 Check the following link for more examples: [LINK](https://semantic-release.gitbook.io/semantic-release/recipes/release-workflow/maintenance-releases)
 
 #### making fixes:
