@@ -11,6 +11,8 @@ Prometheus and Grafana servers are provisioned through the previously docker-com
 After making sure that the correct files was on our server we ran `docker compose -f docker-compose.yml pull
 docker compose -f docker-compose.yml up -d` to take down the old docker image and create the new one that included the grafana and prometheus. After setting up the grafane and prometheus, we changed the password to what Helge asked us to do. 
 
+> **_NOTE:_** We aimed at provisioning a persistent Dashboard through the free tier of Grafana Cloud, but this is valid for only 2 weeks. As an alternative we will provide the Dashboard by instantiating a new Digital Ocean droplet so we can host Grafana's server this way. 
+
 #### Scrapped metrics:
 - ```minitwit_http_request_duration_seconds```: through the measurement of the request duration and the provisioning of endpoint labels, we intend to create a Histogram that presents the average response time by endpoint. This could be used to further improve on poorly behaving endpoints in the future.
 
