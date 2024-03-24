@@ -5,7 +5,7 @@ To set up monitoring we changed our docker compose files to include ```Prometheu
 - Adding the corresponding metric implementation: These can be seen in the ```ApplicationMetrics.cs``` file. 
 - Selecting when to trigger such measurements: the use of them can be inspected in ```CatchAllMiddleware.cs```.
 
-Prometheus and Grafana servers are provisioned through the previously docker-compose.yml file. Besides, Prometheus requires some further configuration in order to know which endpoint to scrape for metrics; this config resides in ```prometheus.yml```.
+Prometheus server is provisioned through the previously mentioned docker-compose.yml file. Besides, Prometheus requires some further configuration in order to know which endpoint to scrape for metrics; this config resides in ```prometheus.yml```.
 
 > **_NOTE:_** Because our workflow is not pushing any changes to the `docker-compose.yml` file onto our server, we shh into the server and changed the `docker-compose.yml` file to the new one, and we made a secure copy of our `prometheus.yml` file onto the server by using this command `scp prometheus.yml root@209.38.178.164:/csharp-minitwit/prometheus.yml`. 
 After making sure that the correct files was on our server we ran `docker compose -f docker-compose.yml pull
