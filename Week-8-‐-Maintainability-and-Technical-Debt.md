@@ -46,6 +46,6 @@ https://github.com/marketplace/actions/hadolint-action
 - When it comes to complexity it is highest in our Models and Tests:
 ![Skærmbillede 2024-03-26 kl  20 19 20](https://github.com/DevopsGroupC/Minitwit/assets/134838313/568a8f7a-7b71-4045-9e92-63f939065d26)
 
-
+- In the python test it is adding some users and therefore putting in a password. SonarQube reacted on this and said there was a security issue. However from how our program and tests are structured it is not a problem, but it was good that it got us aware of this. 
 
 
