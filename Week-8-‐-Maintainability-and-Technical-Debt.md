@@ -29,8 +29,10 @@
 - Provided by the course
 ### How
 - reference: 
-* * https://medium.com/@seifeddinerajhi/creating-perfect-dockerfiles-with-hadolint-a-step-by-step-guide-to-image-optimization-25faec667884
-* * https://github.com/marketplace/actions/hadolint-action
+https://medium.com/@seifeddinerajhi/creating-perfect-dockerfiles-with-hadolint-a-step-by-step-guide-to-image-optimization-25faec667884
+https://github.com/marketplace/actions/hadolint-action
 
 ## CodeClimate ([Link](https://codeclimate.com/github/DevopsGroupC/Minitwit))
+
+
 ## SonarQube / SonarCloud ([Link](https://sonarcloud.io/project/overview?id=DevopsGroupC_Minitwit))
