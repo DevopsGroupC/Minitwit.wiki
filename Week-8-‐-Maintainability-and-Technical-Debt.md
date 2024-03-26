@@ -39,13 +39,14 @@ https://github.com/marketplace/actions/hadolint-action
 - Overall CodeClimate gave us some good suggestions on how to clean the code to ensure a higher quality, however most of the issues it found was related to some code that was either given to us in class or automatically generated when we made the database, so issues that we do not intend to fix. We had 44 issues.
 
 ## SonarQube / SonarCloud ([Link](https://sonarcloud.io/project/overview?id=DevopsGroupC_Minitwit))
-- It was really nice that the issues was divided into categories. Here are the categories: 
+- It was really nice that the issues was divided into categories. 
+- The first time SonarQube analyzed our code we had a lot of issues, but we also still had the 'old' python code.Before we cleaned up the code we had a lot of issues: 
 ![Skærmbillede 2024-03-26 kl  20 13 11](https://github.com/DevopsGroupC/Minitwit/assets/134838313/7ffc68ab-9a7f-4aa3-a2ef-99d57c7a485e)
-- The first time SonarQube analyzed our code we had a lot of issues, but we also still had the 'old' python code. We therefore deleted the python code and ran it again, and a lot of the issues disappeared. 
+We therefore deleted the python code and ran it again, and a lot of the issues disappeared:
+![Skærmbillede 2024-03-26 kl  20 31 15](https://github.com/DevopsGroupC/Minitwit/assets/134838313/c98436c4-e9ba-48c2-b58c-242d7c863653)
 - When it came to duplicated lines, it is all in the Migration folder, which is the code automatically generated when we did the database. 
 - When it comes to complexity it is highest in our Models and Tests:
 ![Skærmbillede 2024-03-26 kl  20 19 20](https://github.com/DevopsGroupC/Minitwit/assets/134838313/568a8f7a-7b71-4045-9e92-63f939065d26)
-
 - In the python test it is adding some users and therefore putting in a password. SonarQube reacted on this and said there was a security issue. However from how our program and tests are structured it is not a problem, but it was good that it got us aware of this. 
 
 
