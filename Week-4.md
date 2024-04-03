@@ -55,7 +55,22 @@ we adjusted in the settings:
 -> settings > Branches > require status checks before merging
 ![image](https://github.com/ebrvc/DevOps-GroupC/assets/89137171/20647f83-962a-424d-9a05-d79e3b464883)
 
-
-
 ### 29th Feb - Deploy.sh
 Deploy.sh used the wrong path for cd: 'cd csharp-minitwit' it should be 'cd /csharp-minitwit'. For some reason the script is run, but from the root, and for some other reason, the cd command in the shell script requires a '/' in front, although this is not necessary when SSH'ing into the server manually.
+
+# Provisioning a droplet through vagrant
+- Used exercises session for reference;
+1. Setup the environment variables
+devops keys required: (Ask Ellie for the data)
+* `DOCKER_USERNAME`
+* `DOCKER_PASSWORD`
+* `PROVISION_TOKEN` - personal access token through DO 
+* `do_ssh_key` - the private and public key in your computer
+
+2. cd into the csharp folder and `vagrant up`. IMPORTANT: Ensure that no .vagrant folder exists in the repository before running
+3. Observe any discrepancies (especially if Docker is installed, otherwise you will have to ssh into the docker manually and install it yourself)
+4. Now you should have the droplet ready. Remember to reattach the reserved IP address to the droplet.
+
+
+
+
