@@ -5,25 +5,31 @@ To set up monitoring we changed our docker compose files to include ```Prometheu
 - Adding the corresponding metric implementation: These can be seen in the ```ApplicationMetrics.cs``` file. 
 - Selecting when to trigger such measurements: the use of them can be inspected in ```CatchAllMiddleware.cs```.
 
-Prometheus server is provisioned through the previously mentioned docker-compose.yml file. Besides, Prometheus requires some further configuration in order to know which endpoint to scrape for metrics; this config resides in ```prometheus.yml```.
-
-> **_NOTE:_** Because our workflow is not pushing any changes to the `docker-compose.yml` file onto our server, we shh into the server and changed the `docker-compose.yml` file to the new one, and we made a secure copy of our `prometheus.yml` file onto the server by using this command `scp prometheus.yml root@209.38.178.164:/csharp-minitwit/prometheus.yml`. 
-After making sure that the correct files was on our server we ran `docker compose -f docker-compose.yml pull
-docker compose -f docker-compose.yml up -d` to take down the old docker image and create the new one that included the grafana and prometheus. After setting up the grafane and prometheus, we changed the password to what Helge asked us to do. 
+Prometheus server is provisioned through the previously mentioned docker-compose.yml file, so it runs inside the same Droplet as the main server. Prometheus server is configured through the ```prometheus.yml``` file. 
 
 > **_NOTE:_** We are provisioning a persistent Grafana Dashboard through a Digital Ocean droplet. 
 
-#### Scrapped metrics:
-- ```minitwit_http_request_duration_seconds```: through the measurement of the request duration and the provisioning of endpoint labels, we intend to create a Histogram that presents the average response time by endpoint. This could be used to further improve on poorly behaving endpoints in the future.
+#### Server metrics:
+Besides the default metrics provided by prometheus-net.AspNetCore package, we decided to create a middleware that is triggered with all incoming requests so we provide some extra metrics to the /metrics endpoint so it can be scrapped by Prometheus and sent to Grafana.
 
-PromQL query used: ```avg by(endpoint) (minitwit_http_request_duration_seconds_sum{endpoint!="other"} / minitwit_http_request_duration_seconds_count{endpoint!="other"})```
+- ```minitwit_http_request_duration_seconds```: through the measurement of the request duration and the provisioning of endpoint labels, we intend to create a Histogram that presents the average response time by endpoint. This could be used to further improve on poorly behaving endpoints in the future.
 
 - ```minitwit_http_requests_total```: through the measurement of the total requests received by the application and the provisioning of endpoint labels, we can have visibility of which endpoints are the most important for our application, and also work as a way of detecting other metrics such as total registered users or total messages written.
 
 - ```minitwit_http_response_status_code_total```: through the measurement of the total of status codes returned by the application responses we could introduce some monitoring targeting the most critical status codes, such as 401(Unauthorized), 404 (Not found), 429(Too Many Requests), 500 (Internal Server Error), 503(Service Unavailable), etc. 
 
-> **_NOTE:_** Talk about further metrics that could be useful and explain time constraints if we do not manage to implement them.
+#### Database metrics
+Ask Ellie before completing.
 
+#### Grafana visualizations
+Given the available metrics, we expose the following visualizations to our Grafana Dashboard:
+![image](https://github.com/DevopsGroupC/Minitwit/assets/80256770/dc8a9a44-6365-452f-bc15-3b0f7520b09d)
+
+#### Categories of monitoring being used
+- Application monitoring: 
+- Infrastructure monitoring: even though we haven't set this monitoring ourselves, Digital Ocean provides some out of the box monitoring for its droplets, such as CPU usage, memory usage, DISK I/O, Disk Usage, Bandwith, etc.
+
+ 
 ### Releases
 We are using semantic-release plugin together with the "release" workflow file. semantic-release is originally meant for publishing and working with node/npm packages, but we are using it purely for the functionality of automating and publishing github releases.
 Check the following link for more examples: [LINK](https://semantic-release.gitbook.io/semantic-release/recipes/release-workflow/maintenance-releases)
