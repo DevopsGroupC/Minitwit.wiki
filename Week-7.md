@@ -19,17 +19,27 @@ Besides the default metrics provided by prometheus-net.AspNetCore package, we de
 - ```minitwit_http_response_status_code_total```: through the measurement of the total of status codes returned by the application responses we could introduce some monitoring targeting the most critical status codes, such as 401(Unauthorized), 404 (Not found), 429(Too Many Requests), 500 (Internal Server Error), 503(Service Unavailable), etc. 
 
 #### Database metrics
-Ask Ellie before completing.
+Ask Ellie before completing on how it was configured.
 
-#### Grafana visualizations
-Given the available metrics, we expose the following visualizations to our Grafana Dashboard:
-![image](https://github.com/DevopsGroupC/Minitwit/assets/80256770/dc8a9a44-6365-452f-bc15-3b0f7520b09d)
+### Categories of monitoring
+#### Monitoring the business
+These metrics are registered by querying the database on some specific indicators, such as:
+- Messages registered (application usage)
+- Users registered (conversion)
+- Follower registrations (users interaction level)
 
-#### Categories of monitoring being used
-- Application monitoring: 
-- Infrastructure monitoring: even though we haven't set this monitoring ourselves, Digital Ocean provides some out of the box monitoring for its droplets, such as CPU usage, memory usage, DISK I/O, Disk Usage, Bandwith, etc.
+#### Application monitoring
+- Rate of HTTP requests received per endpoint: we can identify the most requested endpoints. In combination with the average request duration by endpoint, it can help us identifying critical parts of our application to be refactored in the future.
+- Total number of requests (last 24hs): overall visibility of application load.
+- Average request duration by endpoint: it helps in monitoring the performance of each endpoint, might help in identifying weaknesses.
+- Total count of errors per status code (last 24hs).
+- Top 10 unhandled exception endpoints.
+- Top 10 Requested endpoints (API).
 
- 
+#### Infrastructure monitoring
+- Even though we haven't set this monitoring ourselves, Digital Ocean provides some out of the box monitoring for its droplets, such as CPU usage, memory usage, DISK I/O, Disk Usage, Bandwith, etc.
+
+
 ### Releases
 We are using semantic-release plugin together with the "release" workflow file. semantic-release is originally meant for publishing and working with node/npm packages, but we are using it purely for the functionality of automating and publishing github releases.
 Check the following link for more examples: [LINK](https://semantic-release.gitbook.io/semantic-release/recipes/release-workflow/maintenance-releases)
