@@ -39,6 +39,11 @@ These metrics are registered by querying the database on some specific indicator
 #### Infrastructure monitoring
 - Even though we haven't set this monitoring ourselves, Digital Ocean provides some out of the box monitoring for its droplets, such as CPU usage, memory usage, DISK I/O, Disk Usage, Bandwith, etc.
 
+#### Some learnings from monitoring
+By analyzing metrics, specifically "average request duration by endpoint", and incorporating research conducted by Ellie, we successfully reduced latency across our endpoints. This improvement is evident in the screenshot below:
+<img width="689" alt="image" src="https://github.com/DevopsGroupC/Minitwit/assets/80256770/8972a665-34d6-4595-a8fd-98f1e5dd449f">
+
+The primary cause of the high latency was the geographical separation between our Database (hosted in the NYC region) and our application server (in the FRA region). Digital Ocean's documentation highlights the potential performance issues caused by hosting database droplets and application servers in different regions. For more details, refer to the [Digital Ocean community question on managed MySQL performance](https://www.digitalocean.com/community/questions/managed-mysql-performance).
 
 ### Releases
 We are using semantic-release plugin together with the "release" workflow file. semantic-release is originally meant for publishing and working with node/npm packages, but we are using it purely for the functionality of automating and publishing github releases.
