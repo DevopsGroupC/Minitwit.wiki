@@ -1,0 +1,3 @@
+Issue 1: The Grafana dashboard has been queried. 
+Issue 2: After updating the grafana, the Loki was still missing. This has been approached.....
+Issue 3: Docker-compose file has been updated to make it up to date. 
