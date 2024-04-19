@@ -11,6 +11,7 @@
 - Going trough the workflow? (like he talked about in class)
 - Some one getting our user + password to docker hub (because we share it)
 - Docker opens up ports ?
+- In the database the data is stored as clear text
 
 #### Construct risk scenarios (e.g. Attacker performs SQL injection on web application to download sensitive user data)
 
