@@ -8,7 +8,7 @@
 - Access to docker hub (because we share one account) (maybe not?)
 
 #### Identify threat sources (e.g. SQL injection)
-- Going trough the workflow? (like he talked about in class)
+- Going trough the workflow? (like he talked about in class) (CI pipeline) is this possible?
 - Some one getting our user + password to docker hub (because we share it)
 - Docker opens up ports ?
 - In the database the data is stored as clear text
