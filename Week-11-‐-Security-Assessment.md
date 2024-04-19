@@ -1,13 +1,13 @@
-### 1. Risk Identification
+### 1. Risk Identification (e.g. web application)
 #### Identify assets
 - Web application
 - Database
 - CI / workflow
-- Dependencies and libraries (are they updated, or does the versions we use have vulnerabilities)
+- Dependencies and libraries (are they updated, or does the versions we use have vulnerabilities?)
 - Our GitHub secrets??? (maybe not)
 - Access to docker hub (because we share one account) (maybe not?)
 
-#### Identify threat sources 
+#### Identify threat sources (e.g. SQL injection)
 - Going trough the workflow? (like he talked about in class)
 - Some one getting our user + password to docker hub (because we share it)
 - Docker opens up ports ?
