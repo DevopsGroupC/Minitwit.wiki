@@ -3,9 +3,15 @@
 - Web application
 - Database
 - CI / workflow
-- Dependencies and libraries 
+- Dependencies and libraries (are they updated, or does the versions we use have vulnerabilities)
+- Our GitHub secrets??? (maybe not)
+- Access to docker hub (because we share one account) (maybe not?)
 
-#### Identify threat sources (e.g. SQL injection)
+#### Identify threat sources 
+- Going trough the workflow? (like he talked about in class)
+- Some one getting our user + password to docker hub (because we share it)
+- Docker opens up ports ?
+
 #### Construct risk scenarios (e.g. Attacker performs SQL injection on web application to download sensitive user data)
 
 ### 2. Risk Analysis (Discuss what are you going to do about each of the scenarios)
