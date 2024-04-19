@@ -5,3 +5,5 @@ Cause:
 - When calling unfollow, if the user is already not following another target user. We were returning 400 BAD REQUEST. According to the original script. we should return 204, regardless.
 All issues have been solved and changed accordingly.
 
+## Docker swarm /nginx related
+- https://learn.microsoft.com/en-us/virtualization/community/team-blog/2017/20170419-use-nginx-to-load-balance-across-your-docker-swarm-cluster
