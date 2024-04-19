@@ -1,5 +1,5 @@
-### 1. Risk Identification (e.g. web application)
-#### Identify assets
+### 1. Risk Identification 
+#### Identify assets (e.g. web application)
 - Web application
 - Database
 - CI / workflow
