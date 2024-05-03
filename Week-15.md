@@ -8,10 +8,11 @@ Onwards, we used the command `terraform destroy -auto-approve`, which effectivel
 
 After successfully getting Terraform running, we updated the GitHub workflow.
 
-We then looked into how we could run Prometheus on a docker swarm. We managed to deploy this successfully, and created a new dashboard at Grafana, to monitor the activity. At this point, the server/vm for monitoring and logging is not integrated in Terraform. 
+We then looked into how we could run Prometheus on a docker swarm. We managed to deploy this successfully, and created a new dashboard at Grafana, to monitor the activity. 
 
-We parameterized the Terraform implementation to accept different environments for deployment, such as staging and production. This separation allowed us to maintain distinct configurations for each environment, essential for testing without impacting the live environment.
+We parameterized the Terraform implementation to accept different environments for deployment, such as staging and production.
 
-We integrated Docker Swarm with our Terraform setup to effectively manage our containers. By provisioning the Docker Swarm infrastructure via Terraform, we automated the scaling and management of our containers across multiple nodes, enhancing the resilience and scalability of our application.
+We integrated Docker Swarm with our Terraform setup to effectively manage our containers. By provisioning the Docker Swarm infrastructure via Terraform, we automated the scaling and management of our containers across multiple nodes, hereby we gain resilience and scalability.
+At this point, the server/vm for monitoring and logging and the database is not integrated in Terraform. 
 
 To solve, integrate, and deploy we have used the provided resources from the course, as well as Google, stack overflow, chatGPT, and official guidelines provided by DigitalOcean.
