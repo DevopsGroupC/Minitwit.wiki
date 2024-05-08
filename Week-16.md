@@ -27,7 +27,7 @@ Then we restarted the server
 
 ### Automating the mounting process
 The last thing to do was to automate the process, so the volume will be mounted automatically when restarted. 
-This was done by finding the UUID
+This was done by finding the UUID (Universal Unique Identifier).
 `sudo blkid`
 
 Editting the /etc/fstab -file
