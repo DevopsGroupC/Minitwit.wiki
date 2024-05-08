@@ -10,7 +10,7 @@ This freed up the memory on the disk of our server.
 We were now able to access our Grafana platform and ssh into the server again. 
 
 ### Mounting a volume and redirecting the data
-Next point was to mount the volume we had one digitalocean. 
+Next point was to mount the volume we had on digitalocean. 
 We stopped the Grafana server
 `sudo systemctl stop grafana-server`
 
