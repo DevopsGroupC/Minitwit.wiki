@@ -38,5 +38,5 @@ UUID=your-uuid /mnt/volume_fra1_02 ext4 defaults 0 2
 Thereafter we tested the configuration, by rebooting the server and checking that everything was set up correctly. 
 
 
-## Slow réponse on the /public
+## Slow response on the /public-endpoint
 Having the Grafana server being down, we could not monitor properly, but When visiting our running production application we concluded, that it was responding very slow. We looked into the query for fetching the tests from the database, and adjusted it to be more efficient, and secondly we looked at the indexing of the database, to optimise how to fetch data more efficiently. 
