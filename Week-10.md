@@ -8,8 +8,8 @@ Regarding the Loki implementation as a data source in Grafana in order to track 
 - Download the last ZIP file containing the Loki binary from the official GitHub repo: https://github.com/grafana/loki/releases
 - Unzip it on the Grafana droplet, make the Loki binary executable by running the following command: chmod +x loki-linux-amd64
 - Create a configuration file 'loki-config.yaml'
-
-```auth_enabled: false
+```yaml
+auth_enabled: false
 
 server:
   http_listen_port: 3100
