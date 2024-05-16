@@ -2,7 +2,7 @@ Issue 1: The Grafana dashboard has been queried.
 Issue 2: After updating the grafana, the Loki was still missing. This has been approached.....
 Issue 3: Docker-compose file has been updated to make it up to date. 
 
-**Weekly update**
+**Weekly update** n\
 Regarding the Loki implementation as a data source in Grafana in order to track logs and better understand possible misbehaviours, we followed the following steps:
 
 - Download the last ZIP file containing the Loki binary from the official GitHub repo: https://github.com/grafana/loki/releases
