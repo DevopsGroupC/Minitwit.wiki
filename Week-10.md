@@ -58,4 +58,7 @@ limits_config:
 - Configure Grafana to use Loki as a data source running on port 3100
 - Configure our MiniTwit application to use Serilog to push logs to Loki: dotnet add package Serilog / dotnet add package Serilog.Sinks.Http
 - Configure the appsettings.json to send logs to the correct Grafana Loki endpoint (ip:3001)
-- Add relevant logs throughout the entire codebase where necessary to log important events
+- Add relevant logs throughout the entire codebase where necessary to log important events, e.g.:
+```csharp
+_logger.LogWarning("User registration failed for {Username}. Errors: {ModelErrors}", model.username, string.Join(", ", modelErrors));
+```
