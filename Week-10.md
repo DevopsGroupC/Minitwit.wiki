@@ -49,7 +49,8 @@ compactor:
 limits_config:
   enforce_metric_name: false
   reject_old_samples: true
-  reject_old_samples_max_age: 168h```
+  reject_old_samples_max_age: 168h
+```
 
 - This configuration file sets up Loki to run on a single node with minimal replication, stores log data and indexes on the filesystem, and sets some constraints on the data being ingested. It uses in-memory storage for the ring (which is suitable for our development setup) and the filesystem for storing log chunks and index data.
 - Run Loki with this command: ./loki-linux-amd64 -config.file=loki-config.yaml
