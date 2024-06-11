@@ -13,3 +13,4 @@
 - Create access key for spaces bucket
 - Create 2 droplets, reserve IPs, delete droplets
 - Update the secrets in GitHub - the ssh keys and DB connection string
+- Change the IP address of our monitoring server in the appsetting files to the new reserved IP
