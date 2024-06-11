@@ -12,3 +12,4 @@
 - Create access token for terraform with full access
 - Create access key for spaces bucket
 - Create 2 droplets, reserve IPs, delete droplets
+- Update the secrets in GitHub - the ssh keys and DB connection string
